@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Checks data/base.json and writes feed.xml, feed-pl.xml and release.md. Standard library only."""
+"""Checks data/base.json and writes feed.xml and feed-pl.xml. Standard library only."""
 import json,re,sys
 from html import escape as E
 B='https://lowcydizajnu.github.io/psychology-of-ai/';D=json.load(open('data/base.json',encoding='utf-8'));P={p['id']:p for p in D['papers']}
@@ -22,5 +22,5 @@ for l,f in(('en','feed.xml'),('pl','feed-pl.xml')):
     x=f'<?xml version="1.0" encoding="utf-8"?>\n<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="{l}"><title>{NAME[l]}</title><id>{B}{f}</id><link href="{B}"/><link rel="self" href="{B}{f}"/><updated>{G[0]["date"]}T06:00:00Z</updated><author><name>{NAME[l]}</name></author>\n'
     for g in G[:20]:x+=f'<entry><title>{E(g["title"][l])}</title><id>{B}{f}#{g["date"]}</id><link href="{B}#news"/><updated>{g["date"]}T06:00:00Z</updated><content type="html">{E(body(g,l))}</content></entry>\n'
     open(f,'w',encoding='utf-8').write(x+'</feed>\n')
-g=G[0];open('release.md','w',encoding='utf-8').write(ref(g['intro']['en'])+'\n\n'+'\n'.join(f"- **{P[i['paper']]['en']['headline']}** {P[i['paper']]['en']['finding']} [Paper](https://doi.org/{P[i['paper']]['doi']})" for i in g['items'])+f"\n\n[Open the research base]({B}) · [Po polsku]({B}feed-pl.xml)\n")
+g=G[0]
 print(len(P),'studies,',len(G),'editions, newest',g['date'])
