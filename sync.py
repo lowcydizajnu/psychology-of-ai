@@ -12,6 +12,12 @@ def read(f):
         if 'id' in d and isinstance(d.get('data'),dict):o.append({'id':d['id'],**d['data']})
     return o
 p,t,g,m=map(read,sys.argv[1:5])
+# drafts wait for a person's approval and never reach the public site
+p=[x for x in p if not x.get('draft')];g=[x for x in g if not x.get('draft')];ids={x['id'] for x in p}
+for x in g:x.pop('pending',None)
+for x in p:
+    if 'cites' in x:x['cites']=[i for i in x['cites'] if i in ids]
+    if 'rels' in x:x['rels']=[r for r in x['rels'] if r['to'] in ids]
 old=json.load(open('data/base.json',encoding='utf-8'))
 if len(p)<len(old['papers']) or not t or not g or not m:sys.exit(f"Incomplete input: {len(p)} studies, {len(old['papers'])} on the site")
 for x in p:
