@@ -12,7 +12,7 @@ G=sorted(D['digests'],key=lambda g:g['date'],reverse=True)
 bad+=[f"edition {g['date']}: unknown study {i['paper']}" for g in G for i in g['items'] if i['paper'] not in P]
 if bad:sys.exit('\n'.join(bad))
 ref=lambda s:re.sub(r'\s*\[\[([^\]]+)\]\]',lambda m:f" ({P[m[1]]['surnames'][0]} {P[m[1]]['year']})" if m[1] in P else '',s)
-NAME={'en':'Psychology of AI: research base','pl':'Psychologia AI: baza badań'};ACC={'en':'Caveats','pl':'Zastrzeżenia'}
+NAME={'en':'Psychology of AI','pl':'Psychologia AI'};ACC={'en':'Caveats','pl':'Zastrzeżenia'}
 def body(g,l):
     o=f"<p>{E(ref(g['intro'][l]))}</p>"
     for i in g['items']:

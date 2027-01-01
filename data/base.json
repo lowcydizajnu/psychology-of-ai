@@ -7503,14 +7503,18 @@
 },
 "order": 0,
 "status": {
-"en": "Mixed results",
-"pl": "Mieszane wyniki"
+"en": "A little, and not for long. The effect is gone after three months, and other kinds of help often work as well.",
+"pl": "Trochę i na krótko. Po trzech miesiącach efekt znika, a inne formy pomocy często działają równie dobrze."
 },
 "text": {
 "en": "Chatbots ease depression in the short term, but the effect is small and gone after three months [[10.1016_j.jad.2024.04.057]]. The large effects of Therabot were measured against a waiting list [[10.1056_aioa2400802]]. Against an active comparison the advantage mostly disappears: with the Polish Fido [[10.2196_47960]], a generative CBT app [[10.1038_s43856-025-01321-8]] and a therapy chatbot set against plain ChatGPT [[10.2196_82642]]. The exception is a large trial in which AI beat group therapy for anxiety, though group therapy there did no better than waiting [[10.1038_s41746-026-02974-y]]. Several of these studies come from the makers of the product.",
 "pl": "Chatboty łagodzą depresję krótkoterminowo, ale efekt jest mały i zanika po trzech miesiącach [[10.1016_j.jad.2024.04.057]]. Duże efekty Therabota zmierzono względem listy oczekujących [[10.1056_aioa2400802]]. Przy aktywnej kontroli przewaga przeważnie znika: tak było z polskim Fido [[10.2196_47960]], generatywną aplikacją CBT [[10.1038_s43856-025-01321-8]] i chatbotem terapeutycznym zestawionym z ChatGPT [[10.2196_82642]]. Wyjątkiem jest duże badanie, w którym AI pokonała w lęku terapię grupową, choć ta nie wypadła lepiej niż lista oczekujących [[10.1038_s41746-026-02974-y]]. Część tych badań pochodzi od twórców produktu."
 },
-"updated": "2027-01-01"
+"updated": "2027-01-01",
+"q": {
+"en": "Can a chatbot help with depression or anxiety?",
+"pl": "Czy chatbot pomaga na depresję i lęk?"
+}
 },
 {
 "id": "relacje",
@@ -7520,14 +7524,18 @@
 },
 "order": 1,
 "status": {
-"en": "Disputed",
-"pl": "Sporne"
+"en": "In the moment, yes. Over weeks and months the results conflict.",
+"pl": "Doraźnie tak. W skali tygodni i miesięcy wyniki są sprzeczne."
 },
 "text": {
 "en": "Talking to an AI companion brings relief in the moment [[10.1093_jcr_ucaf040]]. That does not seem to add up: a three-week trial found no change in relationships [[10.1609_aies.v8i2.36618]], and a year-long panel found slightly more isolation, a weak link that failed robustness checks [[10.1177_09567976261427747]]. These findings do not exclude each other, because they cover different time spans. Seeking company from AI goes with lower well-being [[10.1038_s41562-026-02516-2]], but that is a correlation.",
 "pl": "Rozmowa z towarzyszem AI przynosi doraźną ulgę [[10.1093_jcr_ucaf040]]. Ta ulga raczej się nie kumuluje: trzytygodniowe badanie nie wykazało zmian w relacjach [[10.1609_aies.v8i2.36618]], a roczny panel wykazał nieco większą izolację, choć ten słaby związek nie przeszedł testów odporności [[10.1177_09567976261427747]]. Wyniki się nie wykluczają, bo dotyczą różnych okresów. Szukanie towarzystwa u AI idzie w parze z niższym dobrostanem [[10.1038_s41562-026-02516-2]], ale to korelacja."
 },
-"updated": "2027-01-01"
+"updated": "2027-01-01",
+"q": {
+"en": "Does talking to AI make us less lonely?",
+"pl": "Czy rozmowa z AI zmniejsza samotność?"
+}
 },
 {
 "id": "perswazja",
@@ -7537,14 +7545,18 @@
 },
 "order": 2,
 "status": {
-"en": "Well supported",
-"pl": "Dobrze udokumentowane"
+"en": "Yes, about as well as another person can. Facts do most of the work, and the same skill can weaken conspiracy beliefs.",
+"pl": "Tak, mniej więcej tak dobrze jak człowiek. Najwięcej dają fakty. Ta sama umiejętność osłabia też wiarę w teorie spiskowe."
 },
 "text": {
 "en": "LLMs persuade about as well as people [[10.1038_s41598-025-30783-y]], voters included [[10.1038_s41586-025-09771-9]]. Facts and their number matter more than personalisation [[10.1073_pnas.2403116121]] [[10.1126_science.aea3884]], despite an earlier smaller study [[10.1038_s41598-024-53755-0]]. The same power weakens conspiracy beliefs [[10.1126_science.adq1814]], an effect repeated by another team [[10.1038_s41598-026-66242-5]]. Whether it matters that people know they are talking to AI is open: two studies disagree [[10.1093_pnasnexus_pgaf325]] [[10.1038_s41598-026-66242-5]].",
 "pl": "LLM przekonują mniej więcej tak jak ludzie [[10.1038_s41598-025-30783-y]], także wyborców [[10.1038_s41586-025-09771-9]]. Fakty i ich liczba znaczą więcej niż personalizacja [[10.1073_pnas.2403116121]] [[10.1126_science.aea3884]], mimo wcześniejszego, mniejszego badania [[10.1038_s41598-024-53755-0]]. Ta sama siła osłabia teorie spiskowe [[10.1126_science.adq1814]], co powtórzył inny zespół [[10.1038_s41598-026-66242-5]]. Otwarte pozostaje pytanie, czy ma znaczenie wiedza, że rozmawia się z AI: dwa badania są sprzeczne [[10.1093_pnasnexus_pgaf325]] [[10.1038_s41598-026-66242-5]]."
 },
-"updated": "2027-01-01"
+"updated": "2027-01-01",
+"q": {
+"en": "Can AI change our minds?",
+"pl": "Czy AI potrafi zmienić nasze zdanie?"
+}
 },
 {
 "id": "poznanie",
@@ -7554,14 +7566,18 @@
 },
 "order": 3,
 "status": {
-"en": "Disputed",
-"pl": "Sporne"
+"en": "It improves the work people hand in. Whether they know more afterwards is disputed.",
+"pl": "Poprawia oddawane prace. To, czy po nich wie się więcej, jest sporne."
 },
 "text": {
 "en": "Meta-analysis reports large gains from ChatGPT [[10.1016_j.compedu.2024.105224]], while careful experiments find a better essay but no more knowledge [[10.1111_bjet.13544]] and weaker memory after 45 days [[10.1016_j.ssaho.2025.102287]]. The likely reason is what gets measured: work made with AI, or what the student can do without it. Correlations with critical thinking [[10.3390_soc15010006]] do not prove harm. Tools that make students explain do better [[10.1007_s10648-025-10039-x]], and a short reflection prompt helps [[10.3389_fpsyg.2026.1926110]].",
 "pl": "Metaanaliza wykazuje duże zyski z ChatGPT [[10.1016_j.compedu.2024.105224]], a staranne eksperymenty lepszy esej bez większej wiedzy [[10.1111_bjet.13544]] i słabszą pamięć po 45 dniach [[10.1016_j.ssaho.2025.102287]]. Prawdopodobny powód to przedmiot pomiaru: praca wykonana z AI albo to, co student umie bez niej. Korelacje z krytycznym myśleniem [[10.3390_soc15010006]] nie dowodzą szkody. Lepiej wypadają narzędzia, które każą wyjaśniać [[10.1007_s10648-025-10039-x]], a pomaga też krótka zachęta do refleksji [[10.3389_fpsyg.2026.1926110]]."
 },
-"updated": "2027-01-01"
+"updated": "2027-01-01",
+"q": {
+"en": "Does ChatGPT help us learn?",
+"pl": "Czy ChatGPT pomaga się uczyć?"
+}
 },
 {
 "id": "kreatywnosc",
@@ -7571,14 +7587,18 @@
 },
 "order": 4,
 "status": {
-"en": "Mixed results",
-"pl": "Mieszane wyniki"
+"en": "It makes ideas more alike. Whether it also makes them better is not settled.",
+"pl": "Pomysły stają się do siebie podobne. Czy są też lepsze, nie wiadomo."
 },
 "text": {
 "en": "Ideas made with AI become more alike; experiments [[10.1126_sciadv.adn5290]] and a meta-analysis [[10.1080_0144929x.2026.2726451]] agree on this. The gain in quality is less certain: early studies found it [[10.1038_s41562-024-01953-1]], but later ones found none from a plain chatbot [[10.1145_3772318.3791185]] [[10.1145_3706598.3714198]]. An AI that only asks questions improved ideas without the cost [[10.1145_3772318.3791185]].",
 "pl": "Pomysły tworzone z AI stają się do siebie podobne; zgadzają się co do tego eksperymenty [[10.1126_sciadv.adn5290]] i metaanaliza [[10.1080_0144929x.2026.2726451]]. Mniej pewny jest wzrost jakości: wykazały go wcześniejsze badania [[10.1038_s41562-024-01953-1]], ale późniejsze nie znalazły go u zwykłego chatbota [[10.1145_3772318.3791185]] [[10.1145_3706598.3714198]]. AI, która tylko zadaje pytania, poprawiła pomysły bez tego kosztu [[10.1145_3772318.3791185]]."
 },
-"updated": "2027-01-01"
+"updated": "2027-01-01",
+"q": {
+"en": "Does AI make us more creative?",
+"pl": "Czy z AI jesteśmy bardziej kreatywni?"
+}
 },
 {
 "id": "zaufanie",
@@ -7588,14 +7608,18 @@
 },
 "order": 5,
 "status": {
-"en": "Mixed results",
-"pl": "Mieszane wyniki"
+"en": "It depends on the task. We prefer AI where it seems more capable and the matter is not personal. We also pick up its errors.",
+"pl": "To zależy od zadania. Wolimy AI, gdy wydaje się zdolniejsza, a sprawa nie jest osobista. Przejmujemy też jej błędy."
 },
 "text": {
 "en": "There is no single \"algorithm aversion\": we prefer AI where it is better and no personal approach is needed [[10.1037_bul0000477]]. AI errors pass to people [[10.1038_s41598-023-42384-8]] [[10.1038_s41562-024-02077-2]], and a warning limits this only in part [[10.1186_s41235-026-00726-w]]. Whether AI advice is followed more than human advice depends on the task: one study says yes [[10.1016_j.chb.2024.108352]], another no [[10.1038_s41598-026-34983-y]]. After a visible error, AI loses more trust than a person [[10.3389_fpsyg.2026.1973138]].",
 "pl": "Nie ma jednej „awersji do algorytmów”: AI wolimy tam, gdzie jest lepsza i nie trzeba indywidualnego podejścia [[10.1037_bul0000477]]. Błędy AI przechodzą na ludzi [[10.1038_s41598-023-42384-8]] [[10.1038_s41562-024-02077-2]], a ostrzeżenie ogranicza to tylko częściowo [[10.1186_s41235-026-00726-w]]. To, czy rad AI słucha się częściej niż ludzkich, zależy od zadania: jedno badanie mówi, że tak [[10.1016_j.chb.2024.108352]], drugie, że nie [[10.1038_s41598-026-34983-y]]. Po widocznym błędzie AI traci więcej zaufania niż człowiek [[10.3389_fpsyg.2026.1973138]]."
 },
-"updated": "2027-01-01"
+"updated": "2027-01-01",
+"q": {
+"en": "Do we trust AI more than people?",
+"pl": "Czy ufamy AI bardziej niż ludziom?"
+}
 },
 {
 "id": "antropomorfizm",
@@ -7605,14 +7629,18 @@
 },
 "order": 6,
 "status": {
-"en": "Disputed",
-"pl": "Sporne"
+"en": "Its replies are often rated as more compassionate. Whether knowing that it is AI spoils the effect is disputed.",
+"pl": "Jej odpowiedzi często oceniamy jako bardziej współczujące. Czy psuje to świadomość, że pisze AI, jest sporne."
 },
 "text": {
 "en": "Onlookers rate AI replies as more compassionate than those of trained responders [[10.1038_s44271-024-00182-6]]. The label matters for how empathy feels in one set of studies [[10.1038_s41562-025-02247-w]], but made no difference to relief in another [[10.1016_j.chbr.2026.101149]]. What people expect of an AI [[10.1038_s42256-023-00720-7]] and how readily they humanise it [[10.1038_s41598-025-19212-2]] shape the experience.",
 "pl": "Postronni oceniają odpowiedzi AI jako bardziej współczujące niż odpowiedzi przeszkolonych osób [[10.1038_s44271-024-00182-6]]. Etykieta wpływa na odbiór empatii w jednej serii badań [[10.1038_s41562-025-02247-w]], ale w innej nie zmieniła ulgi [[10.1016_j.chbr.2026.101149]]. Odbiór kształtują oczekiwania wobec AI [[10.1038_s42256-023-00720-7]] i skłonność do jej uczłowieczania [[10.1038_s41598-025-19212-2]]."
 },
-"updated": "2027-01-01"
+"updated": "2027-01-01",
+"q": {
+"en": "Can AI comfort us like a person?",
+"pl": "Czy AI potrafi pocieszyć jak człowiek?"
+}
 },
 {
 "id": "moralnosc",
@@ -7622,14 +7650,18 @@
 },
 "order": 7,
 "status": {
-"en": "Early but consistent",
-"pl": "Wczesne, ale spójne"
+"en": "Yes. People follow its moral advice even when it contradicts itself, and they cheat more when a machine does it for them.",
+"pl": "Tak. Ludzie idą za jej radami moralnymi, nawet gdy są sprzeczne, i częściej oszukują, gdy robi to za nich maszyna."
 },
 "text": {
 "en": "People follow AI moral advice even when it is inconsistent [[10.1038_s41598-023-31341-0]], a result repeated with newer models and everyday dilemmas [[10.1016_j.cognition.2026.106504]]. Delegating to machines makes cheating easier [[10.1038_s41586-025-09505-x]]. Revealing that the advice comes from AI does not help [[10.1093_ej_uead056]].",
 "pl": "Ludzie idą za moralną radą AI, nawet niespójną [[10.1038_s41598-023-31341-0]]; potwierdziło się to z nowszym modelem i codziennymi dylematami [[10.1016_j.cognition.2026.106504]]. Delegowanie maszynom ułatwia oszukiwanie [[10.1038_s41586-025-09505-x]]. Ujawnienie, że radzi AI, nie pomaga [[10.1093_ej_uead056]]."
 },
-"updated": "2027-01-01"
+"updated": "2027-01-01",
+"q": {
+"en": "Can AI sway our moral choices?",
+"pl": "Czy AI wpływa na nasze wybory moralne?"
+}
 },
 {
 "id": "praca",
@@ -7639,14 +7671,18 @@
 },
 "order": 8,
 "status": {
-"en": "Mixed results",
-"pl": "Mieszane wyniki"
+"en": "People who use it report better results. Studies also link it to loneliness, boredom and detachment, mostly as correlations.",
+"pl": "Osoby, które jej używają, zgłaszają lepsze wyniki. Badania wiążą ją też z samotnością, nudą i dystansem do pracy, ale to głównie korelacje."
 },
 "text": {
 "en": "Workers who use AI report better results [[10.3724_sp.j.1042.2026.0461]], but these are correlations and experiments on teamwork are less favourable [[10.1038_s41562-024-02024-1]]. Costs include loneliness [[10.1037_apl0001103]], lower motivation once AI is put away [[10.1038_s41598-025-98385-2]] and alienation under high digital demands [[10.1016_j.ijinfomgt.2025.102905]].",
 "pl": "Pracownicy używający AI deklarują lepsze wyniki [[10.3724_sp.j.1042.2026.0461]], ale to korelacje, a eksperymenty nad współpracą wypadają mniej korzystnie [[10.1038_s41562-024-02024-1]]. Kosztem bywają samotność [[10.1037_apl0001103]], spadek motywacji po odłożeniu AI [[10.1038_s41598-025-98385-2]] i wyobcowanie przy wysokich wymaganiach cyfrowych [[10.1016_j.ijinfomgt.2025.102905]]."
 },
-"updated": "2027-01-01"
+"updated": "2027-01-01",
+"q": {
+"en": "What does AI change at work?",
+"pl": "Co AI zmienia w pracy?"
+}
 },
 {
 "id": "postawy",
@@ -7656,14 +7692,18 @@
 },
 "order": 9,
 "status": {
-"en": "Tools available",
-"pl": "Narzędzia gotowe"
+"en": "Demographics explain little. There are tested questionnaires to measure it, one of them in Polish.",
+"pl": "Cechy demograficzne tłumaczą niewiele. Są sprawdzone kwestionariusze, które to mierzą, jeden także po polsku."
 },
 "text": {
 "en": "Tested scales exist: GAAIS [[10.1016_j.chbr.2020.100014]], AIAS-4 [[10.3389_fpsyg.2023.1191628]] and ATTARI-12 [[10.1038_s41598-024-53335-2]], the last also in Polish [[10.24425_ppb.2026.153995]]. Its single-factor structure fitted poorly both times. Demographics say little about attitudes [[10.1080_10447318.2022.2151730]] [[10.3389_fpsyt.2025.1641546]].",
 "pl": "Są sprawdzone skale: GAAIS [[10.1016_j.chbr.2020.100014]], AIAS-4 [[10.3389_fpsyg.2023.1191628]] i ATTARI-12 [[10.1038_s41598-024-53335-2]], ta ostatnia także po polsku [[10.24425_ppb.2026.153995]]. Jej jednoczynnikowa struktura w obu badaniach pasowała słabo. Demografia niewiele mówi o postawach [[10.1080_10447318.2022.2151730]] [[10.3389_fpsyt.2025.1641546]]."
 },
-"updated": "2027-01-01"
+"updated": "2027-01-01",
+"q": {
+"en": "Who likes AI, and who fears it?",
+"pl": "Kto lubi AI, a kto się jej boi?"
+}
 },
 {
 "id": "psychologia-maszyn",
@@ -7673,14 +7713,18 @@
 },
 "order": 10,
 "status": {
-"en": "Disputed",
-"pl": "Sporne"
+"en": "It passes many tests made for people, but small changes to a task can break it. Researchers disagree on what that proves.",
+"pl": "Przechodzi wiele testów stworzonych dla ludzi, ale drobna zmiana zadania potrafi ją zmylić. Badacze spierają się, czego to dowodzi."
 },
 "text": {
 "en": "Models pass theory-of-mind tests at adult level [[10.1038_s41562-024-01882-z]] [[10.3389_fnhum.2025.1633272]], but small changes to the tasks break them [[10.18653_v1_2024.eacl-long.138]]. People stumble on some of those changes too [[10.1098_rstb.2023.0499]], so the dispute is about what to measure. Models have errors of their own [[10.1098_rsos.240255]] [[10.1073_pnas.2412015122]] and polish their \"personality\" when tested [[10.1093_pnasnexus_pgae533]].",
 "pl": "Modele zdają testy teorii umysłu na poziomie dorosłych [[10.1038_s41562-024-01882-z]] [[10.3389_fnhum.2025.1633272]], ale drobne zmiany w zadaniach je psują [[10.18653_v1_2024.eacl-long.138]]. Ludzie też potykają się na części tych zmian [[10.1098_rstb.2023.0499]], więc spór dotyczy tego, co mierzyć. Modele mają własne błędy [[10.1098_rsos.240255]] [[10.1073_pnas.2412015122]] i upiększają swoją „osobowość” w testach [[10.1093_pnasnexus_pgae533]]."
 },
-"updated": "2027-01-01"
+"updated": "2027-01-01",
+"q": {
+"en": "Does AI understand what people think?",
+"pl": "Czy AI rozumie, co myślą ludzie?"
+}
 },
 {
 "id": "metodologia",
@@ -7690,14 +7734,18 @@
 },
 "order": 11,
 "status": {
-"en": "Disputed",
-"pl": "Sporne"
+"en": "Only in part. It predicts average results well, but exaggerates them and flattens the differences between groups.",
+"pl": "Tylko częściowo. Dobrze przewiduje średnie wyniki, ale je wyolbrzymia i zaciera różnice między grupami."
 },
 "text": {
 "en": "LLMs predict average survey effects as well as people do [[10.1038_s41586-026-10742-x]], but inflate them [[10.1038_s43588-025-00840-7]] [[10.1038_s41598-025-24700-6]] and flatten social groups [[10.1038_s42256-025-00986-z]]. The result of a silicon sample depends on settings [[10.1177_25152459261461505]]. Meanwhile bots can distort online surveys unnoticed [[10.1073_pnas.2518075122]].",
 "pl": "LLM przewidują średnie efekty ankietowe tak trafnie jak ludzie [[10.1038_s41586-026-10742-x]], ale je zawyżają [[10.1038_s43588-025-00840-7]] [[10.1038_s41598-025-24700-6]] i spłaszczają grupy społeczne [[10.1038_s42256-025-00986-z]]. Wynik „krzemowej próby” zależy od ustawień [[10.1177_25152459261461505]]. Równocześnie boty mogą niepostrzeżenie zafałszować ankiety online [[10.1073_pnas.2518075122]]."
 },
-"updated": "2027-01-01"
+"updated": "2027-01-01",
+"q": {
+"en": "Can AI stand in for people in research?",
+"pl": "Czy AI może zastąpić ludzi w badaniach?"
+}
 },
 {
 "id": "wykrywanie",
@@ -7707,14 +7755,18 @@
 },
 "order": 12,
 "status": {
-"en": "Well supported",
-"pl": "Dobrze udokumentowane"
+"en": "Mostly not. People do about as well as by guessing, and the most confident are wrong most often.",
+"pl": "Zwykle nie. Trafiamy mniej więcej tak, jakbyśmy zgadywali, a najbardziej pewni siebie mylą się najczęściej."
 },
 "text": {
 "en": "Deepfakes [[10.1016_j.chbr.2024.100538]] and AI text [[10.1073_pnas.2208839120]] are detected at chance, and the most confident err most often [[10.1177_09567976231207095]]. Training on single flaws helps little [[10.1073_pnas.2120481119]]; training on overall impressions looks far better, so far in a small sample [[10.1073_pnas.2602122123]].",
 "pl": "Deepfake’i [[10.1016_j.chbr.2024.100538]] i teksty AI [[10.1073_pnas.2208839120]] rozpoznajemy na poziomie przypadku, a najczęściej mylą się najbardziej pewni siebie [[10.1177_09567976231207095]]. Trening na pojedynczych usterkach pomaga mało [[10.1073_pnas.2120481119]]; trening oparty na ogólnym wrażeniu wygląda znacznie lepiej, na razie w małej próbie [[10.1073_pnas.2602122123]]."
 },
-"updated": "2027-01-01"
+"updated": "2027-01-01",
+"q": {
+"en": "Can we tell AI content from the real thing?",
+"pl": "Czy umiemy rozpoznać treści stworzone przez AI?"
+}
 }
 ],
 "digests": [
