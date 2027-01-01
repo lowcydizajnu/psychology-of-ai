@@ -20,7 +20,7 @@ def body(g,l):
     return o
 for l,f in(('en','feed.xml'),('pl','feed-pl.xml')):
     x=f'<?xml version="1.0" encoding="utf-8"?>\n<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="{l}"><title>{NAME[l]}</title><id>{B}{f}</id><link href="{B}"/><link rel="self" href="{B}{f}"/><updated>{G[0]["date"]}T06:00:00Z</updated><author><name>{NAME[l]}</name></author>\n'
-    for g in G[:20]:x+=f'<entry><title>{E(g["title"][l])}</title><id>{B}{f}#{g["date"]}</id><link href="{B}#news"/><updated>{g["date"]}T06:00:00Z</updated><content type="html">{E(body(g,l))}</content></entry>\n'
+    for g in G[:20]:x+=f'<entry><title>{E(g["title"][l])}</title><id>{B}{f}#{g["id"]}</id><link href="{B}#news"/><updated>{g["date"]}T06:00:00Z</updated><content type="html">{E(body(g,l))}</content></entry>\n'
     open(f,'w',encoding='utf-8').write(x+'</feed>\n')
 g=G[0]
 print(len(P),'studies,',len(G),'editions, newest',g['date'])
