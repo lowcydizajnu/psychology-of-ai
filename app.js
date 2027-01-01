@@ -70,7 +70,7 @@ draft:'Draft, not public yet',rv:'Checked by a person',foot:'AI-assisted researc
 ab:{t:'About',l:'A plain-language guide to what psychology has found out about artificial intelligence.',b:[
 ['Why it exists','Research on AI moves fast. A single study makes the headlines, and the one that corrects it goes unnoticed. This site keeps them side by side, so you can see which results hold up.'],
 ['How to use it',['Start with a question and read the short answer.','Check the marks: filled means that other studies back the result, half-filled that they dispute it, and an empty ring that nobody has confirmed it yet.','Open a study to see what was done, or go straight to the original paper.']],
-['How it is made','Claude, an AI model, finds the papers, reads them and drafts the reviews. A person sets the scope and the rules, and corrects mistakes, but has not checked every review against its paper. Check a number in the paper before you cite it. Nothing here is medical advice.'],
+['How it is made','Claude, an AI model, finds the papers, reads them and drafts the reviews. A person sets the scope and the rules and corrects mistakes. Check a number in the paper before you cite it. Nothing here is medical advice.'],
 ['How to read the numbers','GL'],
 ['Follow new studies','Paste this address into an RSS reader. To get them by e-mail, paste it into a service such as Blogtrottr or Feedrabbit.','RSS'],
 ['Privacy','No cookies, analytics or sign-up. Saved studies stay in your browser. GitHub, which hosts the site, logs the IP addresses of visitors for security.'],
@@ -90,7 +90,7 @@ draft:'Szkic, jeszcze niepubliczny',rv:'Sprawdzone przez człowieka',foot:'Badan
 ab:{t:'O stronie',l:'Przewodnik prostym językiem po tym, co psychologia ustaliła o sztucznej inteligencji.',b:[
 ['Po co powstała','Badania nad AI przybywają szybko. Jedno trafia na nagłówki, a to, które je koryguje, przechodzi bez echa. Tu leżą obok siebie, więc widać, które wyniki się utrzymują.'],
 ['Jak z niej korzystać',['Zacznij od pytania i przeczytaj krótką odpowiedź.','Spójrz na znaki: pełny oznacza, że inne badania potwierdzają wynik, połówka, że go podważają, a pusty, że nikt go jeszcze nie potwierdził.','Otwórz badanie, by zobaczyć, co zrobiono, albo przejdź od razu do oryginału.']],
-['Jak powstaje','Claude, model AI, znajduje artykuły, czyta je i pisze recenzje. Człowiek ustala zakres i zasady oraz poprawia błędy, ale nie porównał każdej recenzji z artykułem. Zanim zacytujesz liczbę, sprawdź ją w oryginale. To nie jest porada medyczna.'],
+['Jak powstaje','Claude, model AI, znajduje artykuły, czyta je i pisze recenzje. Człowiek ustala zakres i zasady oraz poprawia błędy. Zanim zacytujesz liczbę, sprawdź ją w oryginale. To nie jest porada medyczna.'],
 ['Jak czytać liczby','GL'],
 ['Śledź nowe badania','Wklej ten adres do czytnika RSS. Aby dostawać je e-mailem, wklej go do usługi takiej jak Blogtrottr lub Feedrabbit.','RSS'],
 ['Prywatność','Bez plików cookie, statystyk i rejestracji. Zapisane badania zostają w Twojej przeglądarce. GitHub, na którym działa strona, ze względów bezpieczeństwa zapisuje adresy IP odwiedzających.'],
