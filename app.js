@@ -66,7 +66,7 @@ none:'No study matches. Remove a filter or try a broader word.',open:'Read the o
 s:{how:'How they did it',num:'What they measured',nul:'What they did not find',cau:'Keep in mind',agr:'Do other studies agree?',det:'Details'},coi:'Conflict of interest',ppl:'Participants',size:'Size',pub:'Published',typ:'Type',basis:'Review based on',sample:'Who took part',pre:'Registered in advance',data:'Data',tags:'Topics',norep:'No other study here has repeated it yet.',gone:'This study is not in the base.',
 ex:'Explore',exs:'See the studies together. Pick a question.',nw:'New studies',nws:'A new edition comes out about once a week.',
 tm:{h:'Each mark is a study, placed by its date. Tap one to open it.'},dm:{h:'Open questions come first. In the other pairs, differences in method or time span can explain the conflict.'},
-draft:'Draft, not public yet',rv:'Checked by a person',foot:'AI-assisted research with human oversight.',fl:'How it is made',
+draft:'Draft, not public yet',rv:'Reviewed by a person',foot:'AI-assisted research with human oversight.',fl:'How it is made',
 ab:{t:'About',l:'A plain-language guide to what psychology has found out about artificial intelligence.',b:[
 ['Why it exists','Research on AI moves fast. A single study makes the headlines, and the one that corrects it goes unnoticed. This site keeps them side by side, so you can see which results hold up.'],
 ['How to use it',['Start with a question and read the short answer.','Check the marks: filled means that other studies back the result, half-filled that they dispute it, and an empty ring that nobody has confirmed it yet.','Open a study to see what was done, or go straight to the original paper.']],
@@ -87,7 +87,7 @@ none:'Żadne badanie nie pasuje. Usuń filtr albo wpisz ogólniejsze słowo.',op
 s:{how:'Jak to zbadano',num:'Co zmierzono',nul:'Czego nie znaleziono',cau:'O czym pamiętać',agr:'Czy inne badania to potwierdzają?',det:'Szczegóły'},coi:'Konflikt interesów',ppl:'Liczba uczestników',size:'Wielkość',pub:'Data publikacji',typ:'Rodzaj',basis:'Podstawa recenzji',sample:'Kto wziął udział',pre:'Rejestracja z góry',data:'Dane',tags:'Tematy',norep:'Żadne inne badanie z bazy jeszcze go nie powtórzyło.',gone:'Tego badania nie ma w bazie.',
 ex:'Eksploruj',exs:'Zobacz badania razem. Wybierz pytanie.',nw:'Nowe badania',nws:'Nowe wydanie ukazuje się mniej więcej raz w tygodniu.',
 tm:{h:'Każdy znak to badanie ustawione według daty. Dotknij, by je otworzyć.'},dm:{h:'Najpierw pytania wciąż otwarte. W pozostałych parach sprzeczność mogą tłumaczyć różnice w metodzie lub okresie.'},
-draft:'Szkic, jeszcze niepubliczny',rv:'Sprawdzone przez człowieka',foot:'Badania opracowane z pomocą AI, pod nadzorem człowieka.',fl:'Jak to powstaje',
+draft:'Szkic, jeszcze niepubliczny',rv:'Przejrzane przez człowieka',foot:'Badania opracowane z pomocą AI, pod nadzorem człowieka.',fl:'Jak to powstaje',
 ab:{t:'O stronie',l:'Przewodnik prostym językiem po tym, co psychologia ustaliła o sztucznej inteligencji.',b:[
 ['Po co powstała','Badania nad AI przybywają szybko. Jedno trafia na nagłówki, a to, które je koryguje, przechodzi bez echa. Tu leżą obok siebie, więc widać, które wyniki się utrzymują.'],
 ['Jak z niej korzystać',['Zacznij od pytania i przeczytaj krótką odpowiedź.','Spójrz na znaki: pełny oznacza, że inne badania potwierdzają wynik, połówka, że go podważają, a pusty, że nikt go jeszcze nie potwierdził.','Otwórz badanie, by zobaczyć, co zrobiono, albo przejdź od razu do oryginału.']],
